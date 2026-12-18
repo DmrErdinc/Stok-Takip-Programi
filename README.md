@@ -17,6 +17,17 @@
 
 </div>
 
+## English project overview
+
+**Business software · Next.js · NestJS · TypeScript · Prisma**
+
+A stock and point-of-sale application featuring barcode-assisted checkout, inventory movements, returns, role-based access and operational reports.
+
+[Developer portfolio](https://github.com/DmrErdinc)
+
+---
+
+
 ---
 ## 📸 Ekran Görüntüleri
 
